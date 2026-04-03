@@ -1,0 +1,5 @@
+bin
+vendor
+dashboard.db
+.env
+.server_pid
